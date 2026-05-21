@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pattern Design | Sahily Tallet Yip</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/pattern.css">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="header__brand">
+      <a href="index.html" class="header__logo">
+        <img src="assets/img/STY.svg" alt="Sahily Tallet Yip">
+      </a>
+    </div>
+
+    <nav class="header__nav">
+      <a href="branding.html" class="header__link">Branding</a>
+      <a href="ilustracion.html" class="header__link">Ilustración</a>
+      <a href="pattern.html" class="header__link">Pattern Design</a>
+      <a href="about.html" class="header__link">About</a>
+      <a href="contacto.html" class="header__link">Contacto</a>
+    </nav>
+
+  </header>
+
+
+  <main class="pattern-page">
+
+    <section class="pattern-hero">
+
+      <p class="pattern-hero__label">
+        Pattern Design
+      </p>
+
+      <h1>
+        Repetición, textura y ritmo visual.
+      </h1>
+
+    </section>
+
+
+    <section class="pattern-grid">
+
+      <button class="pattern-item pattern-item--large" data-img="assets/img/Cocina5.jpg">
+        <img src="assets/img/Cocina5.jpg" alt="Pattern Cocina 5">
+      </button>
+
+      <button class="pattern-item" data-img="assets/img/Cocina6.jpg">
+        <img src="assets/img/Cocina6.jpg" alt="Pattern Cocina 6">
+      </button>
+
+      <button class="pattern-item" data-img="assets/img/Paj7.jpg">
+        <img src="assets/img/Paj7.jpg" alt="Pattern Pajaros 7">
+      </button>
+
+      <button class="pattern-item pattern-item--wide" data-img="assets/img/Paj8.jpg">
+        <img src="assets/img/Paj8.jpg" alt="Pattern Pajaros 8">
+      </button>
+
+      <button class="pattern-item" data-img="assets/img/Paj9.jpg">
+        <img src="assets/img/Paj9.jpg" alt="Pattern Pajaros 9">
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose">×</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+ <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+ <script src="js/pattern.js"></script>
+
+</body>
+</html>

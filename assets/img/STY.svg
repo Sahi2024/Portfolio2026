@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104.78 31.89">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-3 {
+        fill: #1d1d1b;
+        font-family: Gulax-Regular, Gulax;
+        font-size: 12px;
+      }
+    </style>
+  </defs>
+  <text class="cls-3" transform="translate(9.87 22.04)"><tspan x="0" y="0">SAHI</tspan><tspan class="cls-2" x="22.22" y="0">L</tspan><tspan x="26.06" y="0">Y </tspan><tspan class="cls-1" x="35.06" y="0">T</tspan><tspan x="40.16" y="0">ALLET YIP</tspan></text>
+</svg>

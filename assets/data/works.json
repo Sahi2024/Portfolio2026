@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "title": "BandCamp",
+    "category": "Branding",
+    "cover": "assets/img/Band1.svg",
+    "images": [
+      "assets/img/Band2.svg",
+      "assets/img/Band3.svg",
+      "assets/img/Band4.svg",
+      "assets/img/Band5.svg",
+      "assets/img/Band6.svg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "RakutenTV",
+    "category": "Branding",
+    "cover": "assets/img/Rak1.svg",
+    "images": [
+      "assets/img/Rak2.svg",
+      "assets/img/Rak3.svg",
+      "assets/img/Rak4.svg",
+      "assets/img/Rak5.svg",
+      "assets/img/Rak6.svg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Ñamsectos",
+    "category": "Branding",
+    "cover": "assets/img/Nam1.svg",
+    "images": [
+      "assets/img/Nam2.svg",
+      "assets/img/Nam3.svg",
+      "assets/img/Nam4.svg",
+      "assets/img/Nam5.svg",
+      "assets/img/Nam6.svg",
+      "assets/img/Nam7.svg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Chimpatía",
+    "category": "Branding",
+    "cover": "assets/img/Chim1.svg",
+    "images": [
+      "assets/img/Chim2.svg",
+      "assets/img/Chim3.svg",
+      "assets/img/Chim4.svg",
+      "assets/img/Chim5.svg",
+      "assets/img/Chim6.svg",
+      "assets/img/Chim7.svg",
+      "assets/img/Chim8.svg",
+      "assets/img/Chim9.svg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Uppercase",
+    "category": "Ilustración",
+    "cover": "assets/img/Upp2.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Cien Lunas",
+    "category": "Ilustración",
+    "cover": "assets/img/Lun2.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Huerto",
+    "category": "Ilustración",
+    "cover": "assets/img/Huerto4.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Habana",
+    "category": "Ilustración",
+    "cover": "assets/img/Habana2.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Cocina",
+    "category": "Pattern Design",
+    "cover": "assets/img/Cocina5.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Pájaros",
+    "category": "Pattern Design",
+    "cover": "assets/img/Paj7.jpg"
+  }
+]

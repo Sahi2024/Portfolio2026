@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilustración | Sahily Tallet Yip</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/ilustracion.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__brand">
+      <a href="index.html" class="header__logo">
+        <img src="assets/img/STY.svg" alt="Sahily Tallet Yip">
+      </a>
+    </div>
+
+    <nav class="header__nav">
+      <a href="branding.html" class="header__link">Branding</a>
+      <a href="ilustracion.html" class="header__link">Ilustración</a>
+      <a href="pattern.html" class="header__link">Pattern Design</a>
+      <a href="about.html" class="header__link">About</a>
+      <a href="contacto.html" class="header__link">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="illustration-page">
+
+    <section class="illustration-hero">
+      <p class="illustration-hero__label">Ilustración</p>
+      <h1>Narrativas visuales y personajes.</h1>
+    </section>
+
+    <section class="illustration-gallery">
+
+      <button class="illustration-item" data-img="assets/img/Carrera1.jpg">
+        <img src="assets/img/Carrera1.jpg" alt="Carrera">
+      </button>
+
+      <button class="illustration-item illustration-item--contain" data-img="assets/img/Florida3.jpg">
+        <img src="assets/img/Florida3.jpg" alt="Florida">
+      </button>
+
+      <button class="illustration-item illustration-item--contain" data-img="assets/img/Habana2.jpg">
+        <img src="assets/img/Habana2.jpg" alt="Habana">
+      </button>
+
+      <button class="illustration-item" data-img="assets/img/Huerto4.jpg">
+        <img src="assets/img/Huerto4.jpg" alt="Huerto">
+      </button>
+
+      <button class="illustration-item" data-img="assets/img/Lun1.jpg">
+        <img src="assets/img/Lun1.jpg" alt="Luna 1">
+      </button>
+
+      <button class="illustration-item illustration-item--contain" data-img="assets/img/Lun2.jpg">
+        <img src="assets/img/Lun2.jpg" alt="Luna 2">
+      </button>
+
+      <button class="illustration-item" data-img="assets/img/Lun3.jpg">
+        <img src="assets/img/Lun3.jpg" alt="Luna 3">
+      </button>
+
+    </section>
+
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose">×</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="js/ilustracion.js"></script>
+
+</body>
+</html>
